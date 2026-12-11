@@ -1,29 +1,29 @@
-Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
-Raspberry Pi RP2040 (C2040),Part,2,1.0979,2.1958,https://www.lcsc.com/product-detail/C2040.html,LCSC,Grant,
-Xilinx XC2C128-7VQG100C (C532842),Part,2,33.00,66.00,https://www.lcsc.com/product-detail/C532842.html,LCSC,Grant,
-DS3231SN# RTC IC (C722469),Part,2,3.05,6.10,https://www.lcsc.com/product-detail/C722469.html,LCSC,Grant,
-W25Q16JVUXIQ Flash Memory (C2843335),Part,2,0.35,0.70,https://www.lcsc.com/product-detail/C2843335.html,LCSC,Grant,
-AMS1117-3.3 Regulator (C6186),Part,5,0.06,0.30,https://www.lcsc.com/product-detail/C6186.html,LCSC,Grant,
-1.3 inch SH1106 I2C OLED (C7465997),Part,2,2.85,5.70,https://www.lcsc.com/product-detail/OLED-Display_HS-HS13L03W2C01_C7465997.html,LCSC,Grant,
-CR1220 SMD Battery Holder (C964723),Part,5,0.12,0.60,https://www.lcsc.com/product-detail/Battery-Holders-Clips-Contacts_MYOUNG-BS-12-B3AA003_C964723.html,LCSC,Grant,
-12MHz Crystal Oscillator (C9002),Part,5,0.08,0.40,https://www.lcsc.com/product-detail/C9002.html,LCSC,Grant,
-USB-C 16-Pin Receptacle (C165948),Part,5,0.15,0.75,https://www.lcsc.com/product-detail/C165948.html,LCSC,Grant,
-Tactile Pushbuttons 6x6mm SMD (C318884),Part,20,0.025,0.50,https://www.lcsc.com/product-detail/C318884.html,LCSC,Grant,
-27R 0805 Resistors (C17597),Part,100,0.003,0.30,https://www.lcsc.com/product-detail/C17597.html,LCSC,Grant,
-1k 0805 Resistors (C17513),Part,100,0.003,0.30,https://www.lcsc.com/product-detail/C17513.html,LCSC,Grant,
-4.7k 0805 Resistors (C17673),Part,100,0.003,0.30,https://www.lcsc.com/product-detail/C17673.html,LCSC,Grant,
-5.1k 0805 Resistors (C27834),Part,100,0.003,0.30,https://www.lcsc.com/product-detail/C27834.html,LCSC,Grant,
-10k 0805 Resistors (C17414),Part,100,0.003,0.30,https://www.lcsc.com/product-detail/C17414.html,LCSC,Grant,
-27pF 0805 Capacitors (C1798),Part,50,0.01,0.50,https://www.lcsc.com/product-detail/C1798.html,LCSC,Grant,
-100nF 0805 Capacitors (C49678),Part,50,0.006,0.30,https://www.lcsc.com/product-detail/C49678.html,LCSC,Grant,
-1uF 0805 Capacitors (C28323),Part,50,0.012,0.60,https://www.lcsc.com/product-detail/C28323.html,LCSC,Grant,
-10uF 0805 Capacitors (C15850),Part,20,0.025,0.50,https://www.lcsc.com/product-detail/C15850.html,LCSC,Grant,
-0603 Red Status LEDs (C2286),Part,100,0.008,0.80,https://www.lcsc.com/product-detail/C2286.html,LCSC,Grant,
-2x7P 2.54mm Box Headers (C124375),Part,20,0.09,1.80,https://www.lcsc.com/product-detail/C124375.html,LCSC,Grant,
-Pin Header 15 Position 2.54mm (C124373),Part,5,0.144,0.72,https://www.lcsc.com/product-detail/C124373.html,LCSC,Grant,
-Female Header 2 Position 2.54mm (C49661),Part,20,0.00,0.00,https://www.lcsc.com/product-detail/C49661.html,LCSC,Grant,
-M3x10+6 Hex Nylon Standoffs (C3010640),Part,50,0.0076,0.38,https://www.lcsc.com/product-detail/C3010640.html,LCSC,Grant,
-lLCSC,Shipping,1,46.63,46.63,https://lcsc.com/,LCSC,Grant,
-Custom 2-Layer PCB Fabrication (5 Boards),PCB,1,9.30,9.30,https://jlcpcb.com/,JLCPCB,Grant,
-JLCPCB Shipping (UAE),Shipping,1,50.58,50.58,https://jlcpcb.com/,JLCPCB,Grant,
-Total,,,,196.8558,,,,
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes,Index,LCSC#,MPN,Package,RoHS,MOQ,Multiple
+Built-in Yes SOIC-16-300mil Real Time Clocks RoHS,Part,4,7.4114,29.65,https://www.lcsc.com/product-detail/C722469.html,LCSC,Grant,,1,C722469,DS3231SN#,SOIC-16-300mil,yes,1,1
+Hex Nylon Standoff Male-Female M3*10+6 White,Part,50,0.0075,0.38,https://www.lcsc.com/product-detail/C3010640.html,LCSC,Grant,,2,C3010640,M3*10+6,'-,yes,50,50
+Female Header 2 Position 2.54mm Pitch Single Row Through Hole,Part,20,0.00,0.00,https://www.lcsc.com/product-detail/C49661.html,LCSC,Grant,,3,C49661,2.54-1*2P,"Through Hole,P=2.54mm",yes,10,10
+Pin Header 15 Position 2.54mm Pitch Single Row Through Hole -40℃~+105℃,Part,10,0.1447,1.45,https://www.lcsc.com/product-detail/C124373.html,LCSC,Grant,,4,C124373,B-2100S15P-A110,"Through Hole,P=2.54mm",yes,5,5
+Pin Header 2 Position 2.54mm Pitch Single Row Through Hole -40℃~+105℃,Part,20,0.0275,0.55,https://www.lcsc.com/product-detail/C124375.html,LCSC,Grant,,5,C124375,B-2100S02P-A110,"Through Hole,P=2.54mm",yes,20,20
+Red 645nm LED Indication - Discrete 2.4V 0603,Part,200,0.00,0.00,https://www.lcsc.com/product-detail/C2286.html,LCSC,Grant,,6,C2286,KT-0603R,0603,yes,100,100
+10uF ±10% 25V Ceramic Capacitor X5R 0805,Part,40,0.00,0.00,https://www.lcsc.com/product-detail/C15850.html,LCSC,Grant,,7,C15850,CL21A106KAYNNNE,0805,yes,20,20
+1uF ±10% 50V Ceramic Capacitor X7R 0805,Part,20,0.0282,0.56,https://www.lcsc.com/product-detail/C28323.html,LCSC,Grant,,8,C28323,CL21B105KBFNNNE,0805,yes,10,10
+100nF ±10% 50V Ceramic Capacitor X7R 0805,Part,40,0.0139,0.56,https://www.lcsc.com/product-detail/C49678.html,LCSC,Grant,,9,C49678,CC0805KRX7R9BB104,0805,yes,20,20
+10kΩ ±1% 125mW 0805 Thick Film Resistor,Part,100,0.0032,0.32,https://www.lcsc.com/product-detail/C17414.html,LCSC,Grant,,10,C17414,0805W8F1002T5E,0805,yes,100,100
+5.1kΩ ±1% 125mW 0805 Thick Film Resistor,Part,100,0.0027,0.27,https://www.lcsc.com/product-detail/C27834.html,LCSC,Grant,,11,C27834,0805W8F5101T5E,0805,yes,100,100
+4.7kΩ ±1% 125mW 0805 Thick Film Resistor,Part,100,0.0024,0.24,https://www.lcsc.com/product-detail/C17673.html,LCSC,Grant,,12,C17673,0805W8F4701T5E,0805,yes,100,100
+1kΩ ±1% 125mW 0805 Thick Film Resistor,Part,100,0.0028,0.28,https://www.lcsc.com/product-detail/C17513.html,LCSC,Grant,,13,C17513,0805W8F1001T5E,0805,yes,100,100
+280kΩ ±1% 125mW 0805 Thick Film Resistor,Part,100,0.0031,0.31,https://www.lcsc.com/product-detail/C17597.html,LCSC,Grant,,14,C17597,0805W8F2803T5E,0805,yes,100,100
+Tactile Switch SPST 160gf 1.5mm 5.1mm x 5.1mm Surface Mount,Part,20,0.0198,0.40,https://www.lcsc.com/product-detail/C318884.html,LCSC,Grant,,15,C318884,TS-1187A-B-A-B,"SMD-4P,5.1x5.1mm",yes,20,20
+USB-C (USB TYPE-C) Receptacle Connector 16 Position Surface Mount,Part,5,0.1737,0.87,https://www.lcsc.com/product-detail/C165948.html,LCSC,Grant,,16,C165948,TYPE-C-31-M-12,SMD,yes,5,5
+Crystal 12MHz ±10ppm 20pF SMD3225-4P,Part,10,0.0943,0.94,https://www.lcsc.com/product-detail/C9002.html,LCSC,Grant,,17,C9002,X322512MSB4SI,SMD3225-4P,yes,5,5
+Battery Holder Compatible with CR1220 / ML / LIR1220 Horizontal SMT BS-1220-2 PPS,Part,5,0.1929,0.96,https://www.lcsc.com/product-detail/C964723.html,LCSC,Grant,,18,C964723,BS-12-B3AA003,'-,yes,5,5
+"1.3 128x64 SH1106 chip I2C LCD, OLED, Graphic",Part,2,4.917,9.83,https://www.lcsc.com/product-detail/C7465997.html,LCSC,Grant,,19,C7465997,HS13L03W2C01,'-,yes,1,1
+"3.3V Positive Fixed SOT-223 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators RoHS",Part,20,0.2032,4.06,https://www.lcsc.com/product-detail/C6186.html,LCSC,Grant,,20,C6186,AMS1117-3.3,SOT-223,yes,5,5
+16Mbit 2.7V~3.6V 133MHz SPI USON-8-EP(2x3) Memory RoHS,Part,4,1.4882,5.95,https://www.lcsc.com/product-detail/C2843335.html,LCSC,Grant,,21,C2843335,W25Q16JVUXIQ,USON-8-EP(2x3),yes,1,1
+ARM Cortex-M0+ 32 Bit 133MHz LQFN-56(7x7) Microcontrollers,Part,2,1.0979,2.20,https://www.lcsc.com/product-detail/C2040.html,LCSC,Grant,,22,C2040,RP2040,LQFN-56(7x7),yes,1,1
+20pF ±5% 50V Ceramic Capacitor C0G 0805,Part,60,0.0891,5.35,https://www.lcsc.com/product-detail/C1798.html,LCSC,Grant,,23,C1798,CL21C200JBANNNC,0805,yes,20,20
+240 240 In-system programming TQFP-100(14x14) CPLDs (Complex Programmable Logic Devices) RoHS,Part,2,10.5936,21.19,https://www.lcsc.com/product-detail/C10041.html,LCSC,Grant,,24,C10041,EPM240T100C5N,TQFP-100(14x14),yes,1,1
+LCSC SHIPING,Shipping,1,10.00,10.00,https://www.lcsc.com/cart,LCSC,Grant,,,,,,,,
+JLCPCB,PCB,1,9.30,9.30,https://cart.jlcpcb.com/,JLCPCB,Grant,,,,,,,,
+JLCBCB SHIPING,Shipping,1,25.00,25.00,https://cart.jlcpcb.com/shopcart/cart/,JLCPCB,Grant,,,,,,,,
+Total,,,,130.62,,,,,,,,,,,
