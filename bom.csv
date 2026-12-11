@@ -1,0 +1,22 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+Raspberry Pi RP2040 (C2040),Part,1,0.85,0.85,https://www.lcsc.com/product-detail/C2040.html,LCSC,Grant,Main MCU (LQFN-56)
+Xilinx XC2C128-7VQG100C (C532842),Part,1,3.30,3.30,https://www.lcsc.com/product-detail/C532842.html,LCSC,Grant,CoolRunner-II CPLD (VQFP-100)
+DS3231SN# RTC IC (C722469),Part,1,3.05,3.05,https://www.lcsc.com/product-detail/C722469.html,LCSC,Grant,Real-Time Clock (SOIC-16)
+"1.3"" SH1106 I2C OLED (C7465997)",Part,1,2.85,2.85,https://www.lcsc.com/product-detail/OLED-Display_HS-HS13L03W2C01_C7465997.html,LCSC,Grant,White 128x64 4-pin OLED
+CR1220 Battery Holder (C964723),Part,1,0.12,0.12,https://www.lcsc.com/product-detail/Battery-Holders-Clips-Contacts_MYOUNG-BS-12-B3AA003_C964723.html,LCSC,Grant,SMD backup battery holder (BT1)
+AMS1117-3.3 Regulator (C6186),Part,1,0.09,0.09,https://www.lcsc.com/product-detail/C6186.html,LCSC,Grant,3.3V LDO regulator (SOT-223)
+"Tactile Pushbuttons (SW1, SW2)",Part,2,0.03,0.06,https://www.lcsc.com/product-detail/C318884.html,LCSC,Grant,6x6mm SMD Hour/Min set buttons
+"4.7kΩ 0805 Resistors (R6, R7)",Part,2,0.01,0.02,https://www.lcsc.com/product-detail/C17673.html,LCSC,Grant,I2C SDA/SCL pull-up resistors
+"10kΩ 0805 Resistors (R8, R9)",Part,2,0.01,0.02,https://www.lcsc.com/product-detail/C17414.html,LCSC,Grant,Button pull-up resistors
+100nF 0805 Capacitors (C1-C5),Part,5,0.01,0.05,https://www.lcsc.com/product-detail/C49678.html,LCSC,Grant,Decoupling & button debounce
+"10µF 0805 Capacitors (C6, C7)",Part,2,0.02,0.04,https://www.lcsc.com/product-detail/C15850.html,LCSC,Grant,AMS1117 input/output filtering
+"0603 Status LEDs (LED1, 5, 6, 7)",Part,4,0.01,0.04,https://www.lcsc.com/product-detail/C2286.html,LCSC,Grant,Power & status indicators (+1kΩ resistors)
+"2x7P 2.54mm Box Headers (U1-U4, U6)",Part,5,0.10,0.50,https://www.lcsc.com/product-detail/C124375.html,LCSC,Grant,DS1021-2x7SF11-B expansion headers
+2x5P 2.54mm JTAG Header (U5),Part,1,0.08,0.08,https://www.lcsc.com/product-detail/C124373.html,LCSC,Grant,CPLD JTAG programming port
+M3 Brass Standoffs,Part,4,0.08,0.32,https://www.lcsc.com/product-detail/C7428822.html,LCSC,Grant,Board mounting standoffs
+W25Q16JVUXIQ Flash Memory (C2843335),Part,1,0.35,0.35,https://www.lcsc.com/product-detail/C2843335.html,LCSC,Grant,External QSPI flash for RP2040
+12 MHz Crystal (C9002),Part,1,0.08,0.08,https://www.lcsc.com/product-detail/C9002.html,LCSC,Grant,System clock crystal for RP2040 (+27pF caps)
+USB-C Receptacle (C165948),Part,1,0.15,0.15,https://www.lcsc.com/product-detail/C165948.html,LCSC,Grant,Power & programming port (+5.1kΩ & 27Ω resistors)
+Custom PCB Fabrication,PCB,1,3.50,3.50,https://jlcpcb.com/,JLCPCB,Grant,2-layer custom PCB fabrication
+shipping it to uae,Shipping,1,18.00,18.00,https://jlcpcb.com/,JLCPCB,Grant,
+Total,,,,33.47,,,,
